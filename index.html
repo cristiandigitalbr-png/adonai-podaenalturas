@@ -111,13 +111,13 @@ h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0;letter-spac
 .hero-fade{animation:rise 1s var(--ease) both}
 .hero-fade.d2{animation-delay:.5s}.hero-fade.d3{animation-delay:.65s}.hero-fade.d4{animation-delay:.8s}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.scroll-cue{position:absolute;left:50%;bottom:58px;width:26px;height:42px;border:2px solid rgba(255,255,255,.3);border-radius:20px;transform:translateX(-50%)}
+.scroll-cue{position:absolute;left:50%;bottom:26px;width:26px;height:42px;border:2px solid rgba(255,255,255,.3);border-radius:20px;transform:translateX(-50%)}
 .scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--leaf);animation:cue 1.8s ease-in-out infinite}
 @keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
 
 /* Marquesina */
-.marquee-outer{position:relative;z-index:2;overflow:hidden;padding:24px 0;margin:-38px 0 -24px}
-.marquee{background:var(--leaf);color:var(--forest);overflow:hidden;padding:18px 0;transform:rotate(-1.2deg);width:104%;margin-left:-2%;box-shadow:0 20px 40px -24px rgba(15,42,29,.5)}
+.marquee-outer{position:relative;z-index:2;overflow:hidden}
+.marquee{background:var(--leaf);color:var(--forest);overflow:hidden;padding:18px 0;box-shadow:0 20px 40px -24px rgba(15,42,29,.5)}
 .marquee-track{display:flex;width:max-content;animation:marq 38s linear infinite}
 .marquee:hover .marquee-track{animation-play-state:paused}
 .marquee-track span{display:flex;align-items:center;gap:28px;padding-right:28px;font:700 1.05rem/1 Sora,sans-serif;white-space:nowrap;text-transform:uppercase;letter-spacing:.04em}
